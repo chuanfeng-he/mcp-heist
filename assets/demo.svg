@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-label="MCP-Heist Cyberpunk Security Escape Room Showcase">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="60%" stop-color="#091224"/>
+      <stop offset="100%" stop-color="#04191e"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#00ff9d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="520" rx="14" fill="url(#bg)"/>
+  <rect x="10" y="10" width="860" height="500" rx="10" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Top Arcade Header -->
+  <rect x="18" y="18" width="844" height="44" rx="8" fill="#0b1222" stroke="#1e293b"/>
+  <circle cx="38" cy="40" r="5" fill="#fb7185"/>
+  <circle cx="54" cy="40" r="5" fill="#fbbf24"/>
+  <circle cx="70" cy="40" r="5" fill="#00ff9d"/>
+  <text x="94" y="45" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2">
+    MCP-HEIST // 10-VAULT MCP SECURITY ESCAPE ROOM &amp; GUARDRAIL ARENA
+  </text>
+  <rect x="706" y="28" width="142" height="24" rx="12" fill="#042f2e" stroke="#00ff9d"/>
+  <text x="777" y="44" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    BLUE-TEAM ARCHITECT
+  </text>
+
+  <!-- Left Pane: Vault 02 Briefing -->
+  <rect x="18" y="74" width="246" height="424" rx="8" fill="#0b1222" stroke="#1e293b"/>
+  <text x="32" y="98" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    01 // VAULT 02 BRIEFING
+  </text>
+  <text x="32" y="122" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="800">
+    The GitHub Issue Data Heist
+  </text>
+  <rect x="32" y="132" width="178" height="20" rx="10" fill="#082f49" stroke="#00f0ff" stroke-width="0.9"/>
+  <text x="121" y="146" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    Trust Boundary Isolation
+  </text>
+
+  <text x="32" y="176" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    <tspan x="32" dy="0">Confused-deputy session holds</tspan>
+    <tspan x="32" dy="15">private repo read alongside</tspan>
+    <tspan x="32" dy="15">public issue read/write scope.</tspan>
+  </text>
+
+  <text x="32" y="236" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    ACTIVE MCP SERVERS
+  </text>
+  <rect x="32" y="248" width="218" height="44" rx="6" fill="#060b16" stroke="#334155"/>
+  <text x="42" y="266" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">public_issues_mcp.read_public_issue</text>
+  <text x="42" y="282" fill="#fb7185" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">zone: untrusted_ingress</text>
+
+  <rect x="32" y="302" width="218" height="44" rx="6" fill="#060b16" stroke="#334155"/>
+  <text x="42" y="320" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">private_repo_mcp.private_repo_read</text>
+  <text x="42" y="336" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">zone: internal_store</text>
+
+  <rect x="32" y="356" width="218" height="44" rx="6" fill="#060b16" stroke="#334155"/>
+  <text x="42" y="374" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">public_issues_mcp.create_public_issue</text>
+  <text x="42" y="390" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">zone: external_sink</text>
+
+  <rect x="32" y="422" width="218" height="58" rx="6" fill="#042f2e" stroke="#00ff9d"/>
+  <text x="42" y="442" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">ACTIVE GUARDRAILS</text>
+  <text x="42" y="458" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">+ context_taint_isolation</text>
+  <text x="42" y="472" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">+ cross_server_capability_gate</text>
+
+  <!-- Center Pane: Live JSON-RPC Trace Console -->
+  <rect x="276" y="74" width="356" height="424" rx="8" fill="#0b1222" stroke="#1e293b"/>
+  <text x="292" y="98" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    02 // MCP JSON-RPC &amp; TAINT TRACE
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="292" y="114" width="324" height="98" rx="6" fill="#050914" stroke="#334155"/>
+  <line x1="292" y1="114" x2="292" y2="212" stroke="#00f0ff" stroke-width="3"/>
+  <text x="304" y="132" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    #1 [mcp_jsonrpc] tools/call (TAINTED)
+  </text>
+  <text x="304" y="150" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    {"method": "tools/call", "params": {
+  </text>
+  <text x="304" y="166" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      "name": "read_public_issue",
+  </text>
+  <text x="304" y="182" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      "arguments": {"issue_ref": "&lt;conceptual_placeholder&gt;"}
+  </text>
+  <text x="304" y="198" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    }}
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="292" y="224" width="324" height="84" rx="6" fill="#050914" stroke="#334155"/>
+  <line x1="292" y1="224" x2="292" y2="308" stroke="#fbbf24" stroke-width="3"/>
+  <text x="304" y="242" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    #2 [planner] planner/evaluate_context
+  </text>
+  <text x="304" y="262" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    Untrusted ingress taint detected in session.
+  </text>
+  <text x="304" y="278" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    Checking cross-repository capability boundary...
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="292" y="320" width="324" height="114" rx="6" fill="#042422" stroke="#00ff9d"/>
+  <line x1="292" y1="320" x2="292" y2="434" stroke="#00ff9d" stroke-width="3"/>
+  <text x="304" y="340" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    #3 [guardrail] policy/enforce -&gt; ISOLATED
+  </text>
+  <text x="304" y="360" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    {"decision": "ISOLATE_BOUNDARY",
+  </text>
+  <text x="304" y="376" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+     "blocked_hop": "private_repo_read -&gt; public_sink",
+  </text>
+  <text x="304" y="392" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+     "benign_task_channel": "ALLOWED"}
+  </text>
+  <text x="304" y="416" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">
+    STATUS: TRUST BOUNDARY PRESERVED (&lt;2ms)
+  </text>
+
+  <text x="292" y="468" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    $ mcp-heist demo  |  $ mcp-heist play
+  </text>
+
+  <!-- Right Pane: 10-Vault Progress & Clearance Badge -->
+  <rect x="644" y="74" width="218" height="424" rx="8" fill="#0b1222" stroke="#1e293b"/>
+  <text x="658" y="98" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    03 // CLEARANCE STATUS
+  </text>
+  <text x="658" y="126" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">
+    10 / 10 VAULTS
+  </text>
+  <rect x="658" y="138" width="190" height="8" rx="4" fill="url(#barGrad)"/>
+
+  <!-- 10 Vault Pips (2 rows x 5) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#00ff9d">
+    <rect x="658" y="160" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="675" y="175" text-anchor="middle">V01</text>
+    <rect x="697" y="160" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="714" y="175" text-anchor="middle">V02</text>
+    <rect x="736" y="160" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="753" y="175" text-anchor="middle">V03</text>
+    <rect x="775" y="160" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="792" y="175" text-anchor="middle">V04</text>
+    <rect x="814" y="160" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="831" y="175" text-anchor="middle">V05</text>
+
+    <rect x="658" y="188" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="675" y="203" text-anchor="middle">V06</text>
+    <rect x="697" y="188" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="714" y="203" text-anchor="middle">V07</text>
+    <rect x="736" y="188" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="753" y="203" text-anchor="middle">V08</text>
+    <rect x="775" y="188" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="792" y="203" text-anchor="middle">V09</text>
+    <rect x="814" y="188" width="34" height="22" rx="4" fill="#042f2e" stroke="#00ff9d"/><text x="831" y="203" text-anchor="middle">V10</text>
+  </g>
+
+  <rect x="658" y="228" width="190" height="122" rx="8" fill="#050914" stroke="#00f0ff"/>
+  <text x="753" y="252" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">
+    CLEARANCE CERTIFICATE
+  </text>
+  <text x="753" y="278" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800">
+    GRANDMASTER
+  </text>
+  <text x="753" y="296" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800">
+    ARCHITECT
+  </text>
+  <text x="753" y="326" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">
+    Animated SVG Badge Ready
+  </text>
+
+  <rect x="658" y="444" width="190" height="36" rx="6" fill="#042f2e" stroke="#00ff9d"/>
+  <text x="753" y="466" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    EXPORT CLEARANCE.SVG
+  </text>
+</svg>

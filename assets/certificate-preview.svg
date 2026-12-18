@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="MCP-Heist Architectural Clearance Certificate">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#091224"/>
+      <stop offset="100%" stop-color="#05191d"/>
+    </linearGradient>
+    <linearGradient id="neonStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#00ff9d"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <style>
+      @keyframes pulseBorder {
+        0%, 100% { stroke-opacity: 0.72; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes scanline {
+        0% { transform: translateY(0px); opacity: 0.08; }
+        50% { opacity: 0.20; }
+        100% { transform: translateY(254px); opacity: 0.08; }
+      }
+      @keyframes glowPip {
+        0%, 100% { opacity: 0.88; }
+        50% { opacity: 1; }
+      }
+      .frame-glow { animation: pulseBorder 3.2s ease-in-out infinite; }
+      .scan-bar { animation: scanline 5.5s linear infinite; }
+      .pip-active { animation: glowPip 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="760" height="290" rx="14" fill="url(#bgGrad)"/>
+  <rect x="10" y="10" width="740" height="270" rx="10" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <rect class="frame-glow" x="16" y="16" width="728" height="258" rx="8" fill="none" stroke="url(#neonStroke)" stroke-width="2"/>
+  <rect class="scan-bar" x="18" y="18" width="724" height="3" fill="#00f0ff"/>
+
+  <path d="M28 42 H150 L164 28 H596 L610 42 H732" fill="none" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <text x="44" y="64" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    MCP-HEIST // DEFENSIVE ARCHITECTURE CLEARANCE
+  </text>
+  <rect x="556" y="46" width="160" height="24" rx="12" fill="#042f2e" stroke="#00ff9d" stroke-width="1.2"/>
+  <text x="636" y="62" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    OPERATOR: DEFENDER
+  </text>
+
+  <text x="44" y="108" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="800">
+    10/10 VAULTS BREACHED &amp; PATCHED
+  </text>
+  <text x="44" y="138" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.2">
+    RANK: GRANDMASTER ARCHITECT
+  </text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">
+    <text x="44" y="168">DOMAINS: Trust Boundary Isolation  |  Schema &amp; Context Integrity  |  Least-Privilege Capability Control</text>
+  </g>
+
+    <g class="pip-active" transform="translate(44, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V01</text></g>
+    <g class="pip-active" transform="translate(112, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V02</text></g>
+    <g class="pip-active" transform="translate(180, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V03</text></g>
+    <g class="pip-active" transform="translate(248, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V04</text></g>
+    <g class="pip-active" transform="translate(316, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V05</text></g>
+    <g class="pip-active" transform="translate(384, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V06</text></g>
+    <g class="pip-active" transform="translate(452, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V07</text></g>
+    <g class="pip-active" transform="translate(520, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V08</text></g>
+    <g class="pip-active" transform="translate(588, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V09</text></g>
+    <g class="pip-active" transform="translate(656, 190)"><rect width="58" height="28" rx="5" fill="#052e2b" stroke="#00ff9d" stroke-width="1.4"/><text x="29" y="18" text-anchor="middle" fill="#00ff9d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">V10</text></g>
+
+  <line x1="44" y1="236" x2="716" y2="236" stroke="#1e293b" stroke-width="1"/>
+  <text x="44" y="256" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    ZERO-DEPENDENCY MCP SECURITY ESCAPE ROOM &amp; GUARDRAIL ARENA
+  </text>
+  <text x="716" y="256" text-anchor="end" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    github.com/chuanfeng-he/mcp-heist
+  </text>
+</svg>
